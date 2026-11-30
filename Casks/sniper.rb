@@ -1,6 +1,6 @@
 cask "sniper" do
-  version "0.4.4"
-  sha256 "0c6f625f480974635a4e21ae9a5bb9faeb1a157270e1f773594fc462f3154e36"
+  version "0.4.5"
+  sha256 "147b602fbcbcd6e8506221d8f4ebe951bd7e56b25f75ec3e758c9469a106500e"
 
   url "https://github.com/sm1ee/Sniper/releases/download/v#{version}/Sniper-#{version}-universal.dmg"
   name "Sniper"
