@@ -1,6 +1,6 @@
 cask "codex-lb-statusbar" do
-  version "0.4.7"
-  sha256 "e54534db1cd6f48a325d747c1f59126f693ff10ccf2ec72f978660f200e1795e"
+  version "0.4.8"
+  sha256 "10a256425330ecc21ff2adf4362606ee68a935156538fb10cab95f6c6efa5427"
 
   url "https://github.com/sm1ee/codex-lb-statusbar/releases/download/v#{version}/CodexLBStatusBar-#{version}.dmg"
   name "Codex LB Status Bar"
