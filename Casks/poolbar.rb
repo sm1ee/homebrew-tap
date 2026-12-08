@@ -1,10 +1,10 @@
 cask "poolbar" do
-  version "0.6.4"
-  sha256 "083d22e4a3b988aad18a5dcbc88ba6580862eb5f489160a310b995a6f54878a0"
+  version "0.7.0"
+  sha256 "9a534c585bb7af8a86111f299593d69d5e7ae640121e37f122764b1e693678c2"
 
   url "https://github.com/sm1ee/PoolBar/releases/download/v#{version}/PoolBar-#{version}.dmg"
   name "PoolBar"
-  desc "Unified macOS menu bar app for AI subscription quotas across Direct OAuth, EasyCLIProxyAPI, and codex-lb"
+  desc "Menu bar app and CLI for AI subscription quotas and account pools"
   homepage "https://github.com/sm1ee/PoolBar"
 
   livecheck do
@@ -17,6 +17,7 @@ cask "poolbar" do
   depends_on macos: :ventura
 
   app "PoolBar.app"
+  binary "#{appdir}/PoolBar.app/Contents/Resources/poolbar"
 
   zap trash: [
     "~/Library/Application Support/PoolBar",
