@@ -1,6 +1,6 @@
 cask "poolbar" do
-  version "0.7.10"
-  sha256 "eaefc571b58645f307be6b0e4332e91388cb8a50047ea9e5f8800f6df16b4927"
+  version "0.7.11"
+  sha256 "4e12d6512ecfc51720831fd3dc46b4b18e6976674e7ff1125ecbc32ee37689de"
 
   url "https://github.com/sm1ee/PoolBar/releases/download/v#{version}/PoolBar-#{version}.dmg"
   name "PoolBar"
